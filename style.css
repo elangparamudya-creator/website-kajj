@@ -1,0 +1,91 @@
+body {
+    font-family: Arial;
+    background: #f0f0f0;
+    margin: 0;
+}
+
+/* header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: white;
+}
+
+/* container tengah */
+.container {
+    width: 80%;
+    margin: auto;
+    text-align: left;
+}
+
+/* grid gambar */
+.grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+/* card */
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    width: 150px;
+}
+
+/* gambar */
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* link */
+a {
+    text-decoration: none;
+    color: black;
+}
+.detail {
+    display: flex;
+    gap: 30px;
+    margin-top: 30px;
+    align-items: flex-start;
+}
+
+.detail img {
+    width: 250px;
+    border-radius: 10px;
+}
+
+.detail-text {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    flex: 1;
+}
+.info {
+    display: flex;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.info .card {
+    flex: 1;
+}
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+.nama {
+    font-weight: bold;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.relasi {
+    font-size: 14px;
+    color: gray;
+}
